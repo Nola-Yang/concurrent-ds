@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="460" viewBox="0 0 760 460" font-family="-apple-system,Segoe UI,Roboto,sans-serif">
+<rect width="760" height="460" fill="white"/>
+<text x="78" y="26" font-size="17" font-weight="600">Counter throughput vs. threads</text>
+<line x1="78" y1="396.0" x2="590" y2="396.0" stroke="#e6e6e6"/>
+<text x="68" y="400.0" font-size="12" text-anchor="end" fill="#555">10M</text>
+<line x1="78" y1="280.0" x2="590" y2="280.0" stroke="#e6e6e6"/>
+<text x="68" y="284.0" font-size="12" text-anchor="end" fill="#555">100M</text>
+<line x1="78" y1="164.0" x2="590" y2="164.0" stroke="#e6e6e6"/>
+<text x="68" y="168.0" font-size="12" text-anchor="end" fill="#555">1B</text>
+<line x1="78" y1="48.0" x2="590" y2="48.0" stroke="#e6e6e6"/>
+<text x="68" y="52.0" font-size="12" text-anchor="end" fill="#555">10B</text>
+<line x1="78" y1="48" x2="78" y2="396" stroke="#333"/>
+<line x1="78" y1="396" x2="590" y2="396" stroke="#333"/>
+<text x="78.0" y="418" font-size="12" text-anchor="middle" fill="#555">1</text>
+<text x="206.0" y="418" font-size="12" text-anchor="middle" fill="#555">2</text>
+<text x="334.0" y="418" font-size="12" text-anchor="middle" fill="#555">4</text>
+<text x="462.0" y="418" font-size="12" text-anchor="middle" fill="#555">8</text>
+<text x="590.0" y="418" font-size="12" text-anchor="middle" fill="#555">12</text>
+<text x="334.0" y="444" font-size="13" text-anchor="middle">threads</text>
+<text transform="translate(20,222.0) rotate(-90)" font-size="13" text-anchor="middle">increments / sec</text>
+<polyline points="78.0,237.5 206.0,309.1 334.0,301.9 462.0,299.1 590.0,299.5" fill="none" stroke="#0072B2" stroke-width="2.5"/>
+<circle cx="78.0" cy="237.5" r="3.5" fill="#0072B2"/>
+<circle cx="206.0" cy="309.1" r="3.5" fill="#0072B2"/>
+<circle cx="334.0" cy="301.9" r="3.5" fill="#0072B2"/>
+<circle cx="462.0" cy="299.1" r="3.5" fill="#0072B2"/>
+<circle cx="590.0" cy="299.5" r="3.5" fill="#0072B2"/>
+<line x1="608" y1="56" x2="630" y2="56" stroke="#0072B2" stroke-width="2.5"/>
+<text x="636" y="60" font-size="12.5">mutex</text>
+<polyline points="78.0,192.6 206.0,240.1 334.0,283.9 462.0,332.6 590.0,349.0" fill="none" stroke="#D55E00" stroke-width="2.5"/>
+<circle cx="78.0" cy="192.6" r="3.5" fill="#D55E00"/>
+<circle cx="206.0" cy="240.1" r="3.5" fill="#D55E00"/>
+<circle cx="334.0" cy="283.9" r="3.5" fill="#D55E00"/>
+<circle cx="462.0" cy="332.6" r="3.5" fill="#D55E00"/>
+<circle cx="590.0" cy="349.0" r="3.5" fill="#D55E00"/>
+<line x1="608" y1="78" x2="630" y2="78" stroke="#D55E00" stroke-width="2.5"/>
+<text x="636" y="82" font-size="12.5">atomic</text>
+<polyline points="78.0,161.3 206.0,126.6 334.0,96.3 462.0,69.8 590.0,62.5" fill="none" stroke="#009E73" stroke-width="2.5"/>
+<circle cx="78.0" cy="161.3" r="3.5" fill="#009E73"/>
+<circle cx="206.0" cy="126.6" r="3.5" fill="#009E73"/>
+<circle cx="334.0" cy="96.3" r="3.5" fill="#009E73"/>
+<circle cx="462.0" cy="69.8" r="3.5" fill="#009E73"/>
+<circle cx="590.0" cy="62.5" r="3.5" fill="#009E73"/>
+<line x1="608" y1="100" x2="630" y2="100" stroke="#009E73" stroke-width="2.5"/>
+<text x="636" y="104" font-size="12.5">sharded</text>
+<polyline points="78.0,113.6 206.0,105.1 334.0,79.4 462.0,62.6 590.0,58.0" fill="none" stroke="#CC79A7" stroke-width="2.5"/>
+<circle cx="78.0" cy="113.6" r="3.5" fill="#CC79A7"/>
+<circle cx="206.0" cy="105.1" r="3.5" fill="#CC79A7"/>
+<circle cx="334.0" cy="79.4" r="3.5" fill="#CC79A7"/>
+<circle cx="462.0" cy="62.6" r="3.5" fill="#CC79A7"/>
+<circle cx="590.0" cy="58.0" r="3.5" fill="#CC79A7"/>
+<line x1="608" y1="122" x2="630" y2="122" stroke="#CC79A7" stroke-width="2.5"/>
+<text x="636" y="126" font-size="12.5">approx</text>
+</svg>

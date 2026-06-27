@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="460" viewBox="0 0 760 460" font-family="-apple-system,Segoe UI,Roboto,sans-serif">
+<rect width="760" height="460" fill="white"/>
+<text x="78" y="26" font-size="17" font-weight="600">Hash-set throughput vs. threads  (key range 1M)</text>
+<line x1="78" y1="396.0" x2="590" y2="396.0" stroke="#e6e6e6"/>
+<text x="68" y="400.0" font-size="12" text-anchor="end" fill="#555">100K</text>
+<line x1="78" y1="280.0" x2="590" y2="280.0" stroke="#e6e6e6"/>
+<text x="68" y="284.0" font-size="12" text-anchor="end" fill="#555">1M</text>
+<line x1="78" y1="164.0" x2="590" y2="164.0" stroke="#e6e6e6"/>
+<text x="68" y="168.0" font-size="12" text-anchor="end" fill="#555">10M</text>
+<line x1="78" y1="48.0" x2="590" y2="48.0" stroke="#e6e6e6"/>
+<text x="68" y="52.0" font-size="12" text-anchor="end" fill="#555">100M</text>
+<line x1="78" y1="48" x2="78" y2="396" stroke="#333"/>
+<line x1="78" y1="396" x2="590" y2="396" stroke="#333"/>
+<text x="78.0" y="418" font-size="12" text-anchor="middle" fill="#555">1</text>
+<text x="206.0" y="418" font-size="12" text-anchor="middle" fill="#555">2</text>
+<text x="334.0" y="418" font-size="12" text-anchor="middle" fill="#555">4</text>
+<text x="462.0" y="418" font-size="12" text-anchor="middle" fill="#555">8</text>
+<text x="590.0" y="418" font-size="12" text-anchor="middle" fill="#555">12</text>
+<text x="334.0" y="444" font-size="13" text-anchor="middle">threads</text>
+<text transform="translate(20,222.0) rotate(-90)" font-size="13" text-anchor="middle">operations / sec</text>
+<polyline points="78.0,283.0 206.0,247.6 334.0,213.6 462.0,187.7 590.0,186.5" fill="none" stroke="#0072B2" stroke-width="2.5"/>
+<circle cx="78.0" cy="283.0" r="3.5" fill="#0072B2"/>
+<circle cx="206.0" cy="247.6" r="3.5" fill="#0072B2"/>
+<circle cx="334.0" cy="213.6" r="3.5" fill="#0072B2"/>
+<circle cx="462.0" cy="187.7" r="3.5" fill="#0072B2"/>
+<circle cx="590.0" cy="186.5" r="3.5" fill="#0072B2"/>
+<line x1="608" y1="56" x2="630" y2="56" stroke="#0072B2" stroke-width="2.5"/>
+<text x="636" y="60" font-size="12.5">finegrained</text>
+<polyline points="78.0,321.7 206.0,301.3 334.0,267.0 462.0,236.2 590.0,227.4" fill="none" stroke="#D55E00" stroke-width="2.5"/>
+<circle cx="78.0" cy="321.7" r="3.5" fill="#D55E00"/>
+<circle cx="206.0" cy="301.3" r="3.5" fill="#D55E00"/>
+<circle cx="334.0" cy="267.0" r="3.5" fill="#D55E00"/>
+<circle cx="462.0" cy="236.2" r="3.5" fill="#D55E00"/>
+<circle cx="590.0" cy="227.4" r="3.5" fill="#D55E00"/>
+<line x1="608" y1="78" x2="630" y2="78" stroke="#D55E00" stroke-width="2.5"/>
+<text x="636" y="82" font-size="12.5">lockfree</text>
+<polyline points="78.0,126.9 206.0,98.6 334.0,74.2 462.0,56.0 590.0,51.6" fill="none" stroke="#009E73" stroke-width="2.5"/>
+<circle cx="78.0" cy="126.9" r="3.5" fill="#009E73"/>
+<circle cx="206.0" cy="98.6" r="3.5" fill="#009E73"/>
+<circle cx="334.0" cy="74.2" r="3.5" fill="#009E73"/>
+<circle cx="462.0" cy="56.0" r="3.5" fill="#009E73"/>
+<circle cx="590.0" cy="51.6" r="3.5" fill="#009E73"/>
+<line x1="608" y1="100" x2="630" y2="100" stroke="#009E73" stroke-width="2.5"/>
+<text x="636" y="104" font-size="12.5">resizable</text>
+</svg>
